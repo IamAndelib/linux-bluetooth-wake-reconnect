@@ -52,6 +52,9 @@ returns, it only restores the power state, not connections. BlueZ settings like
 
 At login the adapter is already running, which is why restarts work.
 
+This is reported to KDE as [bug 530247](https://bugs.kde.org/show_bug.cgi?id=530247).
+Once it's fixed in Plasma, you won't need this workaround.
+
 ## The fix
 
 A systemd user service runs each time `bluetooth.target` is reached, which
